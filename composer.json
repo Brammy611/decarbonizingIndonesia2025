@@ -1,0 +1,16 @@
+{
+    "name": "decarbonizing/dashboard",
+    "autoload": {
+        "psr-4": {
+            "Decarbonizing\\Dashboard\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Bram"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.5"
+    }
+}

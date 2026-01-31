@@ -1,0 +1,232 @@
+.registration-section {
+    padding: 0px;
+    background-image: url("../images/decarbo(6).png"); /* Pilih satu yang benar */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    min-height: 100vh;
+}
+
+.registration-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.10); /* lapisan tipis putih */
+    /* backdrop-filter: blur(3px); blur halus */
+    z-index: 1;
+}
+
+.registration-section .container {
+    position: relative;
+    z-index: 2; /* pastikan konten di atas layer blur */
+}
+
+.form-control, .form-select {
+    border: 2px solid #319E80;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #319E80;
+    box-shadow: 0 0 0 0.25rem rgba(49, 158, 128, 0.25);
+}
+
+.form-control::placeholder {
+    color: #88c5b1;
+}
+
+.member-section {
+    /* background: rgba(255, 255, 255, 0.9); */
+    border: 1px solid #319E80;
+}
+
+.document-requirements {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #319E80;
+}
+
+.registration-section .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* penting untuk pusat vertikal */
+    position: relative;
+    z-index: 2;
+}
+
+.registration-section h2 {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+
+.registration-section label {
+    font-size: 16px;
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.50); /* transparan putih */
+    /* backdrop-filter: blur(10px); blur latar belakang */
+    width: 700px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin-top: 2rem;
+    z-index: 3;
+}
+
+.form-section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.form-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.member-section {
+    background-color: rgba(255, 255, 255, 0.30);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.member-section h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.document-requirements {
+    background-color: rgba(255, 255, 255, 0.30);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.requirements-text {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.document-requirements ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+}
+
+.document-requirements li {
+    margin-bottom: 0.5rem;
+}
+
+.document-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.document-link:hover {
+    text-decoration: underline;
+}
+
+.form-text {
+    color: #666;
+    font-size: 0.875rem;
+}
+
+.btn-primary {
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .registration-section {
+        padding: 80px 15px 40px;
+        background-attachment: scroll;
+    }
+
+    .registration-section h2 {
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-container {
+        width: 100%;
+        padding: 1.25rem;
+        margin-top: 1rem;
+    }
+
+    .form-section {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .form-section h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .member-section {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .member-section h4 {
+        font-size: 1.1rem;
+    }
+
+    .document-requirements {
+        padding: 1rem;
+    }
+
+    .document-requirements ul {
+        padding-left: 1rem;
+    }
+
+    .document-requirements li {
+        font-size: 0.9rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .form-text {
+        font-size: 0.8rem;
+    }
+
+    .btn-primary {
+        width: 100%;
+        padding: 0.7rem 1.5rem;
+    }
+
+    .form-label {
+        font-size: 0.95rem;
+    }
+
+    .form-control, .form-select {
+        font-size: 0.95rem;
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .registration-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-container {
+        padding: 1rem;
+    }
+}

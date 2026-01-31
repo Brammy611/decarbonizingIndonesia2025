@@ -1,0 +1,287 @@
+:root {
+    --primary-color: #319E80;
+    --dark-gray: #504A48;
+    --white: #ffffff;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.competition-header{
+    background-image: url('../images/decarbo.png');
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 70px;
+    color: white;
+}
+
+.competition-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px; 
+}
+
+.competition-section {
+    padding: 60px 0;
+    flex: 1;
+    margin-bottom: 30px;
+    position: relative;
+
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+
+.competition-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    outline: 4px solid #49B66E;
+}
+
+.card-header {
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border-bottom: 2px solid #eee; */
+    position: relative;
+    z-index: 1;
+}
+
+
+.competition-card.expanded {
+    background: white;
+}
+
+.card-content {
+    position: relative;
+    z-index: 1;
+    background: white;
+    border-radius: 15px;
+}
+
+.card-header h2 {
+    margin: 0;
+    color: #319E80;
+}
+
+.toggle-icon {
+    font-size: 24px;
+    color: #319E80;
+    font-weight: bold;
+}
+
+.card-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding 0.3s ease-out;
+    padding: 0 2rem;
+}
+
+.competition-card.expanded .card-content {
+    max-height: 3000px;
+    padding: 2rem;
+}
+
+.toggle-icon {
+    font-size: 24px;
+    color: #319E80;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.competition-card.expanded .toggle-icon {
+    transform: rotate(45deg);
+}
+
+.competition-card:hover {
+    transform: translateY(-5px);
+}
+
+.competition-content {
+    display: grid;
+    gap: 2rem;
+}
+
+.description, .requirements, .timeline {
+    margin-bottom: 2rem;
+}
+
+.requirements ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.requirements ul li {
+    padding: 0.5rem 0;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.requirements ul li:before {
+    content: "•";
+    color: #319E80;
+    position: absolute;
+    left: 0;
+}
+
+.timeline {
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.timeline h3 {
+    color: #319E80;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.timeline-phase {
+    margin-bottom: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.phase-title {
+    color: #319E80;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(49, 158, 128, 0.2);
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item .time {
+    min-width: 140px;
+    font-weight: 600;
+    color: #319E80;
+    padding-right: 20px;
+}
+
+.timeline-item .content {
+    flex: 1;
+}
+
+.timeline-item .content h4 {
+    margin: 0 0 5px;
+    color: #504A48;
+    font-size: 1rem;
+}
+
+.timeline-item .content p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-outline-primary {
+    color: #319E80;
+    border-color: #319E80;
+}
+
+.btn-outline-primary:hover {
+    background-color: #319E80;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .timeline-item {
+        flex-direction: column;
+    }
+
+    .collaborator-card {
+        flex-direction: column;
+    }
+    
+    .timeline-item .time {
+        margin-bottom: 10px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+
+    .competition-card.expanded .card-content {
+    max-height: 5000px;
+    padding: 2rem;
+    }
+
+    .competition-card {
+        padding-left: 20px;
+    }
+
+}
+
+.case-collaborator {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(49, 158, 128, 0.1);
+    border-radius: 10px;
+}
+
+.collaborator-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.collaborator-logo {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+}
+
+.collaborator-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.collaborator-info h4 {
+    margin-bottom: 5px;
+    color: #504A48;
+}
+
+.collaborator-info p {
+    color: #319E80;
+    margin: 0;
+}

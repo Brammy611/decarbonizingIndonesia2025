@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Submit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: url('images/decarbo\(4\).png') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .container {
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 20px;
+      padding: 40px;
+      width: 90%;
+      max-width: 1000px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    h1 {
+      color: #3D9E4E;
+      margin-bottom: 40px;
+      font-size: 32px;
+    }
+    .steps {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+    .step {
+      background: white;
+      border: 2px solid #3D9E4E;
+      border-radius: 15px;
+      width: 30%;
+      position: relative;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+    }
+    .step img {
+      width: 263px;
+      height: auto;
+      border-radius: 10px;
+      margin: 5px;
+    }
+    .badge {
+      position: absolute;
+      top: -20px;
+      left: -20px;
+      background: #3D9E4E;
+      color: white;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      font-weight: bold;
+      font-size: 16px;
+      z-index: 5;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .step-content {
+      padding: 15px;
+      font-size: 12px;
+      color: #3D9E4E;
+      text-align: left;
+      background: white;
+      font-weight: 300;
+      border-radius: 15px;
+    }
+    .step-content strong {
+       font-weight: 700;
+    }
+    .button {
+      background: #3D9E4E;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+    .button:hover {
+      background: #338544;
+    }
+    .button::after {
+      content: '➔';
+      margin-left: 10px;
+      font-weight: bold;
+    }
+    .windmill {
+      position: absolute;
+      right: -120px;
+      rotate: -10deg;
+      bottom: -50px;
+      width: auto;
+      height: 500px;
+      z-index: 2;
+    }
+    @media (max-width: 768px) {
+      .steps {
+        flex-direction: column;
+        align-items: center;
+      }
+      .step {
+        width: 80%;
+      }
+      .windmill {
+        height: 250px;
+        right: -60px;
+        bottom: -30px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .step {
+        width: 100%;
+      }
+      .step-content {
+        font-size: 11px;
+      }
+      .button {
+        font-size: 12px;
+        padding: 10px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>How to submit</h1>
+    <div class="steps">
+      <div class="step">
+        <div class="badge">1</div>
+        <img src="images/decarbo(4).png" alt="step image">
+        <div class="step-content">
+            Isikan <strong>nama tim</strong> sesuai dengan yang <strong>didaftarkan</strong>.<br>
+            Pastikan penulisan <strong>huruf besar-kecil (kapitalisasi)</strong> sama persis seperti saat pendaftaran.
+        </div>
+      </div>
+      <div class="step">
+        <div class="badge">2</div>
+        <img src="images/decarbo(4).png" alt="step image">
+        <div class="step-content">
+          Upload file <strong>Surat Orisinalitas</strong> dan file <strong>Infografis</strong> sesuai format yang ditentukan.
+        </div>
+      </div>
+      <div class="step">
+        <div class="badge">3</div>
+        <img src="images/decarbo(4).png" alt="step image">
+        <div class="step-content">
+          <strong>Klik tombol Submit</strong> jika kamu sudah yakin semua data dan file sudah benar.
+        </div>
+      </div>
+    </div>
+    <button class="button">Paham dan lanjutkan</button>
+  </div>
+  <img src="images/windmil.png" alt="Windmill" class="windmill">
+</body>
+</html>
